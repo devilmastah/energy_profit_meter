@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Energy Profit Meter",
+        "description": "Create period energy and money totals based on power and buy/sell prices."
+      }
+    },
+    "error": {
+      "invalid_prefix": "Prefix must not be empty."
+    }
+  }
+}
